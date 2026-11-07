@@ -38,10 +38,14 @@ management:
       exposure:
         include: health,info
 
+company:
+  service:
+    url: http://localhost:5002
+
 job:
   service:
     url: http://localhost:5003
 
-company:
+user:
   service:
-    url: http://localhost:5002
+    url: http://localhost:5001
